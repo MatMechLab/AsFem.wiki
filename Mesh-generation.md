@@ -1,5 +1,5 @@
 For the mesh generation, the [mesh] block is required.
-For example, if one wants to generate the 1d lagrange mesh, you can use:
+For example, if one wants to generate the 1d Lagrange mesh, you can use:
 ```
 [mesh]
   type=asfem
@@ -8,9 +8,10 @@ For example, if one wants to generate the 1d lagrange mesh, you can use:
   xmax=1.0
   nx=10
   meshtype=edge2
+
 ```
 
-Similarly, for 2D and 3D, one can use:
+Similarly, for 2D and 3D cases, one can use:
 ```
 [mesh]
   type=asfem
@@ -22,6 +23,7 @@ Similarly, for 2D and 3D, one can use:
   nx=10
   ny=10
   meshtype=quad4
+[end]
 ```
 and
 ```
@@ -38,9 +40,10 @@ and
   ny=10
   nz=10
   meshtype=hex8
+[end]
 ```
 
-Currently, AsFem supports the following built-in mesh:
+Currently, AsFem supports the following kinds of built-in mesh:
 
 1D--> edge2, edge3, edge4
 
