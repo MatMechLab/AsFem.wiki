@@ -8,7 +8,7 @@ For example, if one wants to generate the 1d Lagrange mesh, you can use:
   xmax=1.0
   nx=10
   meshtype=edge2
-
+[end]
 ```
 
 Similarly, for 2D and 3D cases, one can use:
