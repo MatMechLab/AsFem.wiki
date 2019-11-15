@@ -22,7 +22,16 @@ if one wants to save the generated mesh, then the option 'savemesh=true' is requ
   savemesh=true
 [end]
 ```
-The mesh will be saved as a .vtu file, which should have the name: your_input_file_name+'_mesh.vtu'(.i is removed from your input file name). For example, if your input file is: test.i, then the mesh file name is: test_mesh.vtu. Additionally, AsFem will also print this message in your console.
+The mesh will be saved as a .vtu file, which should have the name: your_input_file_name+'_mesh.vtu'(.i is removed from your input file name). For example, if your input file is: test.i, then the mesh file name is: test_mesh.vtu. 
+
+Additionally, AsFem will also print this message in your console:
+```
+**************************************************************
+*** Start to read input file ...                           ***
+***   start to crate mesh ...                              ***
+***     save mesh to                   hex20m1_mesh.vtu    ***
+***   mesh generation finished !                           ***
+```
 
 Similarly, for 2D and 3D cases, one can use:
 ```
