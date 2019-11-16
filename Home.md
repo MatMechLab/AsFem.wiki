@@ -1,6 +1,6 @@
 # Write a simple input file:
 
-structure of the block in your input file:
+structure of the block in your input file should look like:
 ```
 [block_name]
 type=...
@@ -8,7 +8,7 @@ option1=...
 option2=...
 [end]
 ```
-Here we use [blockname]/[end] bracket pair to set the properties we want. Thus each block pair must end up with an '[end]'. Remember, even there are sub-blocks inside one big block, each block itself still must end up with an '[end]'. Otherwise, your input file will complain about errors to you!
+Here we use the [blockname]/[end] bracket pair to set the properties we want. Thus each block pair must end up with an '[end]'. Remember, even there are sub-blocks inside one big block, each block itself still must end up with an '[end]'. Otherwise, your input file will complain about errors to you!
 
 For one minimal input file, you need:
 ```
@@ -17,7 +17,7 @@ For one minimal input file, you need:
 [end]
 ```
 
-and the name or name list of the defined degree of freedoms (DoFs), which will be displayed in the Paraview when you open the result file(vtu file). Besides, the name of related dofs is required when you want to apply the boundary condition.
+and the name or name list of the defined degrees of freedom (DoFs), which will be displayed in the Paraview when you open the result file(vtu file). Besides, the name of related DoFs is required when you want to apply the boundary condition.
 ```
 [dofs]
 ...
