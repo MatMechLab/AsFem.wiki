@@ -14,8 +14,8 @@ The related block in your input file should look like:
   [your_sub_block_name]
     type=your_element_name
     dofs=ux uy
-    mate=name_of_your_material // this can be ignored
-    block=alldomain            // domain-id, can be ignored
+    mate=name_of_your_material  // this can be ignored
+    domain=alldomain            // domain-id, can be ignored
   [end]
 [end]
 ```
@@ -26,7 +26,7 @@ For example, if we want to the linear elastic analysis, one can use:
     type=mechanics
     dofs=ux uy
     mate=elastic
-    block=alldomain
+    domain=alldomain
   [end]
 [end]
 ```
@@ -42,7 +42,7 @@ then the related material block can be defined as following:
 ```
 where, 'type=' should be given firstly, and the type name should be the buil-in type name or user defined one, i.e. user1, user2... 
 
-Once the type is given, the 'dofs=' should be list, otherwise nobody knows what you want to do. Besides, if one want to define the material, then 'mate=mate_block_name' should be given. 
+Once the type is given, the 'dofs=' should be list, otherwise, nobody knows what you want to do. Besides, if one wants to define the material, then 'mate=mate_block_name' should be given. 
 
 Remember, the 'mate=' is given by **the name of the material block name**, _not the material type name in [mates] block_.
 
