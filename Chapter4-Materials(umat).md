@@ -13,7 +13,7 @@ The structure of the [mates] block looks like:
   [end]
 [end]
 ```
-where the user can define multiple sub-blocks inside the [mates]/[end] block pair. The 'type=' indicates the material you want to use, while 'params=' allows the user to define the parameters they want to use for this material.
+where the user can define multiple sub-blocks ([mate1],[mate2])inside the [mates]/[end] block pair, the **sub block name should be different**, otherwise AsFem will complain about the duplication. The 'type=' indicates the material you want to use, while 'params=' allows the user to define the parameters they want to use for this material.
 
 Currently, AsFem supports:
 - [ ] Constant Poisson Material (type=constpoisson)
@@ -25,12 +25,12 @@ Currently, AsFem supports:
 - [ ] Constant Wave Propagation Material (type=constwave)
 - [ ] Linear Elastic Material (type=linearelastic)
 - [ ] Saint Venant Elastic Material (type=saintvenant)
-- [ ] Saint Venant Elastic Material (type=saintvenant)
-- [ ] Saint Venant Elastic Material (type=saintvenant)
+- [ ] Neo-Hookean Elastic Material (type=neohookean)
+- [ ] Mooney-Rivlin Elastic Material (type=mooneyrivlin)
 - [ ] Wave Propagation Material (type=constwave)
--- [X] TEST
+- [ ] Thermal Mechanics Coupling Material (type=thermelastic)
+- [ ] Linear Elastic Phase Field Fracture Material (type=lpffracture)
+- [ ] Linear Elastic Cahn-Hilliard Diffusion Material (type=elasticch)
+- [ ] User Defined Material (UMAT,currently AsFem suppor 10 umat) (type=user1[,user2,user3,...,user10])
 
-- [] Solid Mechanics (2D and 3D) (type=mechanics)
-- [] Cahn Hilliard diffusion (type=cahnhilliard)
-- [] Mechanically Coupled Thermal Analysis (type=thermalmechanics)
-- [] Phase Field Fracture (under developing, type=linearelasticphasefieldfracture)
+In order to reduce the difficulty of coding, AsFem introduces the tensor calculation, which is quite convenient for tensor-based constitutive law and other tensor calculation.
