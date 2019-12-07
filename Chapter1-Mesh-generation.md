@@ -33,6 +33,78 @@ Additionally, AsFem will also print this message in your console:
 ***   mesh generation finished !                           ***
 ```
 
+Moreover, if one wants to print out the mesh information in the terminal, one can use the 'printmesh=true' option. For example, if we want to print the information of a 1D edge3 type Lagrange mesh, we can use:
+```
+[mesh]
+  type=asfem
+  dim=1
+  xmin=0.0
+  xmax=1.0
+  nx=200
+  meshtype=edge4
+  savemesh=false
+  printmesh=true
+[end]
+```
+then the output should look like:
+```
+***-------------------------------------------------------------------***
+*** Mesh information summary:                                         ***
+***  Nodes=       16, Elmts=        7, NodesPerBulkElmt=  4           ***
+***  Max dim= 1, Min dim= 0, PhyGroup=    3, Meshtype= edge4, Order=3 ***
+***  Physical id                    Phsical Name             Elmts    ***
+***        1                                left                 1    ***
+***        2                               right                 1    ***
+***        3                           alldomain                 5    ***
+***-------------------------------------------------------------------***
+```
+if one wants to print out the details of his mesh, then 'printmesh=dep' option should be used. Consequently, the output should look like:
+```
+***-------------------------------------------------------------------***
+*** Mesh information summary:                                         ***
+***  Nodes=       16, Elmts=        7, NodesPerBulkElmt=  4           ***
+***  Max dim= 1, Min dim= 0, PhyGroup=    3, Meshtype= edge4, Order=3 ***
+***  Physical id                    Phsical Name             Elmts    ***
+***        1                                left                 1    ***
+***        2                               right                 1    ***
+***        3                           alldomain                 5    ***
+***  Physical group information (ID and element ID)                   ***
+***  phyname=                     left, element id=        1          ***
+***  phyname=                    right, element id=        2          ***
+***  phyname=                alldomain, element id=        3          ***
+***  phyname=                alldomain, element id=        4          ***
+***  phyname=                alldomain, element id=        5          ***
+***  phyname=                alldomain, element id=        6          ***
+***  phyname=                alldomain, element id=        7          ***
+***  Element connectivity information(element id: node index):        ***
+***  elmt id=        1:       1                                       ***
+***  elmt id=        2:      16                                       ***
+***  elmt id=        3:       1        2        3        4            ***
+***  elmt id=        4:       4        5        6        7            ***
+***  elmt id=        5:       7        8        9       10            ***
+***  elmt id=        6:      10       11       12       13            ***
+***  elmt id=        7:      13       14       15       16            ***
+***  Node coornidates (node id, x, y, z and weight)                   ***
+***          1:   0.0000e+00,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***          2:   6.6667e-02,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***          3:   1.3333e-01,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***          4:   2.0000e-01,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***          5:   2.6667e-01,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***          6:   3.3333e-01,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***          7:   4.0000e-01,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***          8:   4.6667e-01,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***          9:   5.3333e-01,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***         10:   6.0000e-01,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***         11:   6.6667e-01,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***         12:   7.3333e-01,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***         13:   8.0000e-01,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***         14:   8.6667e-01,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***         15:   9.3333e-01,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***         16:   1.0000e+00,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
+***-------------------------------------------------------------------***
+```
+
+
 Similarly, for 2D and 3D cases, one can use:
 ```
 [mesh]
