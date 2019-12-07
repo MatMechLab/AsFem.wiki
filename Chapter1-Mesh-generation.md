@@ -40,7 +40,7 @@ Moreover, if one wants to print out the mesh information in the terminal, one ca
   dim=1
   xmin=0.0
   xmax=1.0
-  nx=200
+  nx=5
   meshtype=edge4
   savemesh=false
   printmesh=true
@@ -103,7 +103,7 @@ if one wants to print out the details of his mesh, then 'printmesh=dep' option s
 ***         16:   1.0000e+00,   0.0000e+00,   0.0000e+00,   1.000e+00 ***
 ***-------------------------------------------------------------------***
 ```
-
+Since **printmesh=dep** option will print out all the information, includes the nodal coordinates and elemental connectivity, it is suggested **not** use this option in your [mesh] block. If one wants to check the mesh, 'savemesh=true' is already good enough!
 
 Similarly, for 2D and 3D cases, one can use:
 ```
