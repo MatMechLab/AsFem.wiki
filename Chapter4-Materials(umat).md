@@ -31,6 +31,6 @@ Currently, AsFem supports:
 - [ ] Thermal Mechanics Coupling Material (type=thermelastic)
 - [ ] Linear Elastic Phase Field Fracture Material (type=lpffracture)
 - [ ] Linear Elastic Cahn-Hilliard Diffusion Material (type=elasticch)
-- [ ] User Defined Material (UMAT,currently AsFem suppor 10 umat) (type=user1[,user2,user3,...,user10])
+- [ ] User Defined Material (UMAT,currently AsFem suppor 20 umat) (type=user1[,user2,user3,...,user20])
 
 In order to reduce the difficulty of coding, AsFem introduces the tensor calculation, which is quite convenient for tensor-based constitutive law and other tensor calculation.
