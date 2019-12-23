@@ -24,7 +24,7 @@ where the [bcs]/[end] pair denotes the boundary condition block, inside this mas
 ```
 where 'type=' defines which type of boundary condition one wants to use, currently dirichlet, neumann, user1~user10 is supported. 
 
-For user1~user10, they are designed to allow users to do any kind of boundary conditions they want, namely the user-defined boundary condition, short for ubc. Thus, if one wants to apply a robin boundary condition, then one can use one of the user1~user10 cpp file in src/BCs folder to implement your own BC.
+For user1-user10, they are designed to allow users to do any kind of boundary conditions they want, namely the user-defined boundary condition, short for ubc. Thus, if one wants to apply a robin boundary condition, then one can use one of the user1-user10 cpp file in src/BCs folder to implement your own BC.
 
 The 'dof=' defines the name of the dof for the applied boundary condition. **The dof name should be one of the name in [dofs]/[end] block**. 
 
@@ -33,9 +33,9 @@ While 'boundary=' represents the name of the boundaries we want to apply, yes, t
 The last one, 'value=' is the boundary value one wants to apply.
 
 # Dynamic loading
-So, what should I do if I want to apply a dynamic displacement loading to my cubic box? The answer is, 't'. Yes, just put the time-dependent expression, i.e. 0.5*t in your 'value=', AsFem will treat it as a time-dependent boundary condition. For sure, for this case, you definitely need a transient analysis, not a static one!
+So, what should I do if I want to apply a dynamic displacement loading to my cubic box? The answer is, **'t'**. Yes, just put the time-dependent expression, i.e. 0.5*t in your 'value=', AsFem will treat it as a time-dependent boundary condition. For sure, for this case, you definitely need a transient analysis, not a static one!
 
-For example, the following lines defined a dynamic displacement loading (uy) on the top edge of a rectangle domain, but fixed other edges:
+For example, the following lines defined a dynamic displacement loading (ux) on the top edge of a rectangle domain, but fixed other edges:
 ```
 [bcs]
   [fixUx]
