@@ -1,19 +1,19 @@
-For the installation in windows, it is very tricky, you need to install the PETSc first, then you can do compile AsFem after that.
+For the installation in windows, it is very tricky, you need to install the PETSc first, then you can compile AsFem after that.
 
 # Step-1
 Firstly, you need to install the PETSc in your windows system. In order to do this, you need to install [Cygwin](http://www.cygwin.com/). Download it and double click on it, it will ask you to select the FTP server(please choose the one close to you to speed up the download rate).
 
-After that, you can search the GCC, g++, python, make components (GCC/g++, make, python are required to install PETSc). After the necessary components are selected, Cygwin will download it and install them into the folder you selected. If everything is fine, you should find the 'mintty.exe' file in your Cygwin/bin folder.
+After that, you can search the GCC, g++, python, make components (GCC/g++, make, python are required to install PETSc). After the necessary components are selected, Cygwin will download it and install them into the folder you selected. If everything is fine, you should find the 'mintty.exe' file in your Cygwin-install-path/bin folder.
 
 # Step-2
-In order to let the Cygwin compiler knows that we have the msvc c/c++ compiler, please open your start->visualstudo2019->x86_64-native-compiler (whatever the name it is, just a terminal command-prompt, open it!). After the terminal is open, cd into the 'mintty.exe' file's folder, run
+In order to let the Cygwin compiler knows that we have the msvc c/c++ compiler, please open your start->visualstudo2019->x86_64-native-compiler (whatever the name it is, just a terminal command-prompt, open it!). After the terminal is open, cd into the 'mintty.exe' file's folder and run
 ```
 /usr/bin/bash --login
 ```
 it will open a new terminal (named by Cygwin maybe), now both the win32fe compiler and GCC compiler are ready for the next step. Remember, in the following steps, you should do all the compilation stuff in this new terminal!!!
 
 # Step-3
-Now we can do the installation for PETSc in windows since your new terminal is a linux-type terminal, you can download the PETSc via:
+Now we can do the installation for PETSc in windows since your new terminal is a Linux-type terminal, you can download the PETSc via:
 ```
 curl -L -O http://ftp.mcs.anl.gov/pub/petsc/release-snapshots/petsc-3.11.4.tar.gz
 ```
